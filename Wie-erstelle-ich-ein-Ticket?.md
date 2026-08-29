@@ -1,1 +1,26 @@
-Welcome to the livemap wiki!
+Gib einen kurzen, eindeutigen Titel ein, zum Beispiel:
+Bodentexturen werden im Editor nicht angezeigt
+
+Beschreibe den Fehler möglichst genau:
+
+Was hast du gemacht?
+Was ist passiert?
+Was sollte stattdessen passieren?
+Kann der Fehler wiederholt werden?
+Welchen Browser und welches Gerät verwendest du?
+Füge, wenn möglich, einen Screenshot oder ein kurzes Video hinzu.
+
+Klicke auf Create.
+
+Einen Wunsch einreichen
+Klicke ebenfalls auf New issue.
+Beginne den Titel mit Wunsch:, zum Beispiel:
+Wunsch: Ebenen im Editor gruppieren
+Beschreibe kurz:
+Welches Problem löst der Wunsch?
+Wie stellst du dir die Funktion vor?
+Warum wäre sie für Spielleitungen oder Spieler hilfreich?
+Bitte beachten
+Prüfe kurz, ob bereits ein ähnliches Ticket existiert.
+Keine Zugangsdaten, privaten Links oder persönlichen Daten in Tickets posten.
+Freundliche und konkrete Beschreibungen helfen bei einer schnellen Umsetzung.
